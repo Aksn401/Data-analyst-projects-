@@ -32,7 +32,11 @@ Each folder contains the full Colab notebook for one project, with analysis, mod
   - Retail sales forecasting, Tuned Random Forest: test RMSE 277.62, MAE 105.84, R² 0.9325. Top driver: Product MRP (45.5%).
   - Flask backend + Streamlit frontend prepared and tested locally. Live Hugging Face Docker Spaces deployment was not completed — Docker Spaces moved to paid.
 
-More projects will be added here: FoodHub.
+- [foodhub](./foodhub/) — **FoodHub: Food Delivery Data Analysis** (Dec 2025–Jan 2026)
+  - Python Foundations: 1,898 orders, 17 business questions in Pandas / NumPy / Seaborn.
+  - Prep time avg 27.37 min, delivery avg 24.16 min, 10.54% of orders over 60 min, net commission revenue $6,166.30.
+
+All 7 course projects are now in this repository.
 
 ## About
 
