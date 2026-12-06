@@ -11,7 +11,12 @@ Each folder contains the full Colab notebook for one project, with analysis, mod
   - CNN from scratch selected as final model: 93.54% validation accuracy, 94.18% test accuracy.
   - Also tested VGG16 transfer learning (base, base + FFNN, base + FFNN + data augmentation).
 
-More projects will be added here: FoodHub, Personal Loan Campaign, EasyVisa, ReneWind, Medical Assistant (RAG), and SuperKart.
+- [medical-assistant](./medical-assistant/) — **Medical Assistant: RAG-based AI Medical Assistant** (Apr–May 2026)
+  - RAG system grounding Mistral-7B answers in the Merck Manual, with ChromaDB + LangChain.
+  - Compared baseline LLM vs prompt engineering vs RAG on 5 clinical questions.
+  - RAG averaged 4.0/5 groundedness and 4.2/5 relevance (LLM-as-a-Judge).
+
+More projects will be added here: FoodHub, Personal Loan Campaign, EasyVisa, ReneWind, and SuperKart.
 
 ## About
 
