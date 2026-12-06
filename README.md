@@ -24,7 +24,11 @@ Each folder contains the full Colab notebook for one project, with analysis, mod
   - Visa approval classification for OFLC, 6 ensemble models on original / SMOTE / undersampled data, GridSearchCV tuning.
   - Final model XGBoost (tuned): validation F1 0.822, test F1 0.825, test recall 0.939. Top driver: annual wage.
 
-More projects will be added here: FoodHub, Personal Loan Campaign, and SuperKart.
+- [personal-loan](./personal-loan/) — **Personal Loan Campaign: Predicting Personal Loan Acceptance** (Jan–Feb 2026)
+  - AllLife Bank: convert depositors to personal loan customers, only 9.6% accepted (imbalanced).
+  - Final model Decision Tree (post-pruned): accuracy 99.1%, precision 94.8%, recall 95.8%, F1 0.95. Top drivers: income, credit card spending, CD account.
+
+More projects will be added here: FoodHub and SuperKart.
 
 ## About
 
