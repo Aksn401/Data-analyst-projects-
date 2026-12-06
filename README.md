@@ -28,7 +28,11 @@ Each folder contains the full Colab notebook for one project, with analysis, mod
   - AllLife Bank: convert depositors to personal loan customers, only 9.6% accepted (imbalanced).
   - Final model Decision Tree (post-pruned): accuracy 99.1%, precision 94.8%, recall 95.8%, F1 0.95. Top drivers: income, credit card spending, CD account.
 
-More projects will be added here: FoodHub and SuperKart.
+- [superkart](./superkart/) — **SuperKart: Sales Forecasting and Model Deployment** (Jun–Jul 2026)
+  - Retail sales forecasting, Tuned Random Forest: test RMSE 277.62, MAE 105.84, R² 0.9325. Top driver: Product MRP (45.5%).
+  - Flask backend + Streamlit frontend prepared and tested locally. Live Hugging Face Docker Spaces deployment was not completed — Docker Spaces moved to paid.
+
+More projects will be added here: FoodHub.
 
 ## About
 
