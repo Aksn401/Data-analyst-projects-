@@ -20,7 +20,11 @@ Each folder contains the full Colab notebook for one project, with analysis, mod
   - Predictive maintenance with TensorFlow / Keras neural networks, 40 sensor predictors, 20,000 train / 5,000 test.
   - Final model (Adam + dropout) chosen for best F1: 0.9459 validation, 0.9205 on test (recall 0.8617, precision 0.9878).
 
-More projects will be added here: FoodHub, Personal Loan Campaign, EasyVisa, and SuperKart.
+- [easyvisa](./easyvisa/) — **EasyVisa: Visa Approval Facilitation** (Feb–Mar 2026)
+  - Visa approval classification for OFLC, 6 ensemble models on original / SMOTE / undersampled data, GridSearchCV tuning.
+  - Final model XGBoost (tuned): validation F1 0.822, test F1 0.825, test recall 0.939. Top driver: annual wage.
+
+More projects will be added here: FoodHub, Personal Loan Campaign, and SuperKart.
 
 ## About
 
