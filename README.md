@@ -16,7 +16,11 @@ Each folder contains the full Colab notebook for one project, with analysis, mod
   - Compared baseline LLM vs prompt engineering vs RAG on 5 clinical questions.
   - RAG averaged 4.0/5 groundedness and 4.2/5 relevance (LLM-as-a-Judge).
 
-More projects will be added here: FoodHub, Personal Loan Campaign, EasyVisa, ReneWind, and SuperKart.
+- [renwind](./renwind/) — **ReneWind: Wind Turbine Generator Failure Prediction** (Mar–Apr 2026)
+  - Predictive maintenance with TensorFlow / Keras neural networks, 40 sensor predictors, 20,000 train / 5,000 test.
+  - Final model (Adam + dropout) chosen for best F1: 0.9459 validation, 0.9205 on test (recall 0.8617, precision 0.9878).
+
+More projects will be added here: FoodHub, Personal Loan Campaign, EasyVisa, and SuperKart.
 
 ## About
 
